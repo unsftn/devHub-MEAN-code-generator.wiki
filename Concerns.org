@@ -5,4 +5,4 @@
 
    Initial idea steps:
    - generate =users= package just like =mean init= does but with basic generators from =gen/users/=
-   - directly change package behavior by inserting new code (javaScript function if needed) and modifying existing code
+   - directly change package behavior (through generators) by inserting new code (javaScript function if needed) and modifying existing code
