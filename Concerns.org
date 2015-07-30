@@ -1,0 +1,4 @@
+* Users
+** Privileges
+   Resolve user groups and their privileges according to MEAN.TX definitions for =actor=
+   and =actor-group=.
